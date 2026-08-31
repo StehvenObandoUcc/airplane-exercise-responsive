@@ -2,7 +2,7 @@
 
 Aplicación web moderna y responsive para selección de asientos de avión y pasarela de pago para la ruta **BOG → MDE**, inspirada visualmente en el diseño de interfaces aéreas de alta fidelidad y construida con **Next.js (App Router)**, **React**, **JavaScript** y **Tailwind CSS**.
 
-🌐 **Demo en vivo en Vercel**: [https://airplane-exercise-responsive.vercel.app](https://airplane-exercise-responsive.vercel.app)
+🌐 **Demo en vivo en Vercel**: [https://airplane-exercise-responsive.vercel.app?_vercel_share=lcu3RlSzTXuwErFiWEbXWKEuEXh6qzkP)
 
 ---
 
