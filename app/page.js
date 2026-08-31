@@ -89,9 +89,13 @@ export default function SeatSelectionPage() {
           }}
         />
 
-        {/* Ilustración Panorámica del Avión con Selector de Cabina */}
+        {/* Ilustración Panorámica del Avión con Selector de Cabina y Navegación por Scroll/Swipe */}
         <div className="mt-4 sm:mt-6">
-          <AircraftIllustration activeCabin={activeCabin} />
+          <AircraftIllustration
+            cabins={CABINS}
+            activeCabin={activeCabin}
+            onSelectCabin={setActiveCabinId}
+          />
         </div>
 
         {/* Barra de Control: Selector de Cabina (1, 2, 3) y Leyenda de Asientos */}

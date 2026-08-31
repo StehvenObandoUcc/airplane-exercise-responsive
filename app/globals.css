@@ -33,3 +33,33 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Animación de estela blanca (vapor trail / contrail) aerodinámica */
+@keyframes contrailStream {
+  0% {
+    transform: translateX(-40%) scaleX(0.3);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  75% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateX(140%) scaleX(1.2);
+    opacity: 0;
+  }
+}
+
+.animate-contrail-1 {
+  animation: contrailStream 3.8s cubic-bezier(0.25, 0.1, 0.25, 1) infinite;
+}
+
+.animate-contrail-2 {
+  animation: contrailStream 3.8s cubic-bezier(0.25, 0.1, 0.25, 1) infinite 1.3s;
+}
+
+.animate-contrail-3 {
+  animation: contrailStream 3.8s cubic-bezier(0.25, 0.1, 0.25, 1) infinite 2.4s;
+}
