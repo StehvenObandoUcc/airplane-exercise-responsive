@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #F6F6F8;
+    color: #121214;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Patrón de puntos sutil para la zona del avión */
+.bg-grid-dots {
+  background-image: radial-gradient(#d1d5db 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+/* Sombra suave personalizada para el fuselaje */
+.fuselage-shadow {
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.9), 0 16px 30px -8px rgba(0, 0, 0, 0.12);
+}
+
+/* Scrollbar sutil para listas horizontales */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
